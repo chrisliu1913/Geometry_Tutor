@@ -12,3 +12,4 @@ Daily geometry practice questions
 - [November 27, 2026 — Quadrilaterals](quadrilaterals/2026-11-27.md)
 - [November 28, 2026 — Quadrilaterals](quadrilaterals/2026-11-28.md)
 - [November 29, 2026 — Quadrilaterals](quadrilaterals/2026-11-29.md)
+- [November 30, 2026 — Quadrilaterals](quadrilaterals/2026-11-30.md)
