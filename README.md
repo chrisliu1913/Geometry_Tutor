@@ -16,3 +16,4 @@ Daily geometry practice questions
 - [December 1, 2026 — Quadrilaterals](quadrilaterals/2026-12-01.md)
 - [December 2, 2026 — Quadrilaterals](quadrilaterals/2026-12-02.md)
 - [December 3, 2026 — Quadrilaterals](quadrilaterals/2026-12-03.md)
+- [December 4, 2026 — Quadrilaterals](quadrilaterals/2026-12-04.md)
