@@ -23,3 +23,4 @@ Daily geometry practice questions
 
 - [December 6, 2026 — Semester 1 review](semester1-review/2026-12-06.md)
 - [December 7, 2026 — Semester 1 review](semester1-review/2026-12-07.md)
+- [December 8, 2026 — Semester 1 review](semester1-review/2026-12-08.md)
