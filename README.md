@@ -37,3 +37,7 @@ Daily geometry practice questions
 - [December 19, 2026](semester1-review/2026-12-19.md)
 - [December 20, 2026](semester1-review/2026-12-20.md)
 - [December 21, 2026](semester1-review/2026-12-21.md)
+
+## Right Triangles & Trigonometry
+
+- [December 22, 2026](right-triangles-and-trig/2026-12-22.md)
