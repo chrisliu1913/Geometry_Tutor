@@ -43,3 +43,4 @@ Daily geometry practice questions
 - [December 22, 2026](right-triangles-and-trig/2026-12-22.md)
 - [December 23, 2026](right-triangles-and-trig/2026-12-23.md)
 - [December 24, 2026](right-triangles-and-trig/2026-12-24.md)
+- [December 25, 2026](right-triangles-and-trig/2026-12-25.md)
